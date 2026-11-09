@@ -1,4 +1,4 @@
-## FlightRadar Wiki
+## MeowOpenFlightRadar Wiki
 
 - [首页](Home)
 - [安装与运行](Installation)

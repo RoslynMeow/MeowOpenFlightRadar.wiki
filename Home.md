@@ -1,4 +1,4 @@
-# FlightRadar Wiki
+# MeowOpenFlightRadar Wiki
 
 基于 [MeowTileKit](https://github.com/RoslynMeow/MeowTileKit) 的全球航班追踪地图：实时飞机、全球机场 / 跑道 / 导航台 / 空域 / 情报区叠加，桌面版（Electron）+ 浏览器版。
 

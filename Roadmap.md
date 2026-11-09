@@ -1,6 +1,6 @@
 # 路线图
 
-进度与后续计划维护在 [**FlightRadar Roadmap**](https://github.com/users/RoslynMeow/projects/3)（GitHub Projects）。功能建议、优先级调整与「想做但没排期」的想法都欢迎在那里讨论或开 Issue。
+进度与后续计划维护在 [**MeowOpenFlightRadar Roadmap**](https://github.com/users/RoslynMeow/projects/3)（GitHub Projects）。功能建议、优先级调整与「想做但没排期」的想法都欢迎在那里讨论或开 Issue。
 
 ## 已完成
 
