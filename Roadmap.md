@@ -12,12 +12,13 @@
 - FlightAware 数据源 + 设置面板
 - FlightRadar24 数据源（设置面板可切换）
 - Electron 桌面版（Windows 便携版自动发布）
-- 图层开关（机场/报告点/航路点/SID/STAR；空域合并；航图下拉；导航台联动）
+- 图层开关（机场/报告点；空域合并；航图下拉；导航台联动）
 - VFR 报告点（openAIP，57 国）
 - SID/STAR 全球覆盖 + 航路（已用 SkyVector World 航图实现）
+- 移除工程内 FAA CIFP 航路点 / SID-STAR 代码（已由 SkyVector World 航图取代）
 
 ## 进行中 / 计划
 
-- 移除工程内 FAA CIFP 航路点 / SID-STAR 代码（已被 SkyVector 取代）
+- 暂无
 
 > 完整看板、状态与日期以 Projects 为准：[打开 Roadmap](https://github.com/users/RoslynMeow/projects/3)

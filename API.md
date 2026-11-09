@@ -8,13 +8,11 @@
 | GET | `/api/airports?bbox=...` | 视野内机场 |
 | GET | `/api/navaids?bbox=...` | 视野内导航台（VOR/DME/NDB） |
 | GET | `/api/reporting-points?bbox=...` | 视野内 VFR 报告点（openAIP） |
-| GET | `/api/waypoints?bbox=...` | 视野内 IFR 航路点（FAA CIFP，美国） |
 | GET | `/api/airspace?bbox=...` | 视野内空域（openAIP GeoJSON） |
 | GET | `/api/fir?bbox=...` | 视野内 FIR/UIR 边界 |
 | GET | `/api/runways?bbox=...` | 视野内跑道（GeoJSON LineString） |
 | GET | `/api/airports/:ident` | 机场详情（含跑道） |
 | GET | `/api/airports/:ident/runways.geojson` | 跑道 GeoJSON |
-| GET | `/api/airports/:ident/procedures` | 机场 SID/STAR 程序（GeoJSON，FAA CIFP） |
 | GET | `/api/airports/:ident/flights` | 机场航班板（到达/出发/在途/计划，60s 缓存） |
 | GET | `/api/weather/:ident` | 机场 METAR / TAF（5min 缓存） |
 | GET | `/api/notam?q=<FIR/机场/空域>` | 分区 NOTAM（需 `SKYLINK_API_KEY`） |

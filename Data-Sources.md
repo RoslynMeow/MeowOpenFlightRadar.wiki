@@ -8,7 +8,6 @@
 | 机场 / 跑道 / 导航台 | [OurAirports](https://ourairports.com/data/) | 公有领域 |
 | 空域 | [openAIP](https://www.openaip.net) | CC BY-NC 4.0 |
 | VFR 报告点（VRP） | [openAIP](https://www.openaip.net) | CC BY-NC 4.0 |
-| IFR 航路点 / SID / STAR（美国） | [FAA CIFP](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/cifp/)（ARINC 424） | 公有领域 |
 | FIR/UIR 情报区 | [VATSIM / VATSpy](https://github.com/vatsimnetwork/vatspy-data-project) | CC-BY-SA-4.0 |
 | 机场天气 METAR/TAF | [aviationweather.gov](https://aviationweather.gov) | 公有领域 |
 

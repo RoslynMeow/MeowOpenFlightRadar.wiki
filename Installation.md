@@ -35,7 +35,7 @@ npm run dist:dir     # 免打包，仅生成解包目录
 
 ## 静态数据导入
 
-`dev` / `build` / `start` 前会自动运行 `setup:data`，**只导入缺失的数据**（机场/导航台、空域、报告点、情报区、FAA CIFP 航路点/程序），已存在则跳过。
+`dev` / `build` / `start` 前会自动运行 `setup:data`，**只导入缺失的数据**（机场/导航台、空域、报告点、情报区），已存在则跳过。
 
 强制刷新：删掉 `packages/server/data/` 下对应文件，或用单独的导入脚本：
 
@@ -44,7 +44,6 @@ npm run import:airports
 npm run import:airspace
 npm run import:rpp
 npm run import:fir
-npm run import:cifp
 ```
 
 生成的静态数据位于 `packages/server/data/`（已 gitignore）。
