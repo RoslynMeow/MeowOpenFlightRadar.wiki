@@ -32,7 +32,7 @@
 | [配置](Configuration) | 服务端环境变量、代理设置 |
 | [API 参考](API) | 全部 REST / SSE 接口与航迹来源 |
 | [功能详解](Features) | 地图、标注、图层、机场面板、天气等 |
-| [数据源与抓取](Data-Sources) | 各数据来源、授权与 FlightAware / FlightRadar24 抓取原理 |
+| [数据源与获取方式](Data-Sources) | 各数据来源、授权，以及 FlightAware 抓取 / FlightRadar24 接口 |
 | [架构与开发](Architecture) | monorepo 结构、技术栈、模块职责 |
 | [实现方式](Implementation) | 各功能是静态 / 接口 / 抓取 / 代理，以及 Pages 可行性 |
 | [路线图](Roadmap) | 已完成与后续计划（GitHub Projects） |
