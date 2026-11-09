@@ -51,3 +51,7 @@ npm run import:fir
 ## 代理
 
 若本机经代理访问外网，Node 的 `fetch` 默认不读 `HTTP(S)_PROXY`；server 脚本已用 `cross-env NODE_USE_ENV_PROXY=1` 启用 Node 内置代理支持（无代理时无副作用）。
+
+## 其他分发方式
+
+Docker / 公网 Serverless 目前不提供，原因见 [分发与部署](Deployment)。

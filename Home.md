@@ -35,6 +35,7 @@
 | [数据源与获取方式](Data-Sources) | 各数据来源、授权，以及 FlightAware 抓取 / FlightRadar24 接口 |
 | [架构与开发](Architecture) | monorepo 结构、技术栈、模块职责 |
 | [实现方式](Implementation) | 各功能是静态 / 接口 / 抓取 / 代理，以及 Pages 可行性 |
+| [分发与部署](Deployment) | 桌面版 / 浏览器版，以及 Docker、Serverless 暂不做的原因 |
 | [路线图](Roadmap) | 已完成与后续计划（GitHub Projects） |
 | [FAQ](FAQ) | 常见问题与排查 |
 
