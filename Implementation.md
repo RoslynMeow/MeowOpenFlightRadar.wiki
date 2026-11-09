@@ -54,14 +54,4 @@ Access-Control-Allow-Credentials: true
 | 机场航班板 | FlightAware 机场 HTML 解析 | 浏览器抓取 | ❌ |
 | 数据源切换 | 服务端 `SourceManager` | 服务端 | ❌ |
 
-## 纯静态（GitHub Pages）能做什么
 
-**可以**：地图、机场 / 跑道 / 导航台 / 空域 / FIR、搜索与 UI（这些数据在构建时导入，可打包成静态文件）。
-
-**不可以（无后端时）**：FlightRadar24 / FlightAware 实时飞机、天气、NOTAM、SkyVector 航图、历史航迹、机场航班板、数据源切换。
-
-**可行方案**：
-
-1. 纯静态演示：静态航空数据 + 预置飞机快照回放
-2. 静态 + 公开 ADS-B：使用支持 CORS 的公开数据源（OpenSky / adsb.lol 等）
-3. 静态前端 + Serverless 代理：Cloudflare Worker / Vercel 转发 FlightRadar24、天气、SkyVector
