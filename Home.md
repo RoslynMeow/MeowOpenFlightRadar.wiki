@@ -2,8 +2,6 @@
 
 基于 [MeowTileKit](https://github.com/RoslynMeow/MeowTileKit) 的全球航班追踪地图：实时飞机、全球机场 / 跑道 / 导航台 / 空域 / 情报区叠加，桌面版（Electron）+ 浏览器版。
 
-> 主仓库 [README](https://github.com/RoslynMeow/MeowOpenFlightRadar#readme) 只保留概览，完整的使用、配置与开发文档都在本 Wiki。
-
 ## 快速导航
 
 | 文档 | 内容 |
