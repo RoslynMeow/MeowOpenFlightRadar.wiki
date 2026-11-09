@@ -2,6 +2,25 @@
 
 基于 [MeowTileKit](https://github.com/RoslynMeow/MeowTileKit) 的全球航班追踪地图：实时飞机、全球机场 / 跑道 / 导航台 / 空域 / 情报区叠加，桌面版（Electron）+ 浏览器版。
 
+## 最近更新
+
+### v1.2.0 · 2026-11-02
+- 新增 FlightRadar24 数据源并设为默认（配置 `FR24_API_TOKEN` 可获取完整数据）
+- 机场与跑道开关合并为「机场」，空域 / 情报区 / 管制扇区统一为「空域」
+- SkyVector World 航图改为设置面板下拉框
+- 不提供航班板的数据源仅显示机场面板标题栏
+
+### v1.1.0 · 2026-10-19
+- 航图叠加：SkyVector World VFR / Lo / Hi
+- 美国 IFR 航路点 + 全球 VFR 报告点 + SID/STAR 进离场程序
+- 空域 / 情报区 / 管制扇区合并；导航台 VOR/DME、NDB 机场预览联动
+- 新增数据导入脚本 `import:rpp` / `import:cifp`
+
+### v1.0.0 · 2026-10-09
+- 首个版本
+
+[查看全部 Releases](https://github.com/RoslynMeow/MeowOpenFlightRadar/releases)
+
 ## 快速导航
 
 | 文档 | 内容 |
