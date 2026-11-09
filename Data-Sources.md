@@ -4,7 +4,7 @@
 
 | 数据 | 来源 | 获取方式 | 授权 |
 | --- | --- | --- | --- |
-| 实时飞机 | FlightAware / FlightRadar24 | FlightAware = 浏览器抓取；FlightRadar24 = HTTP 接口 | 非官方，仅供试用 |
+| 实时飞机 | FlightAware / FlightRadar24 / ADS-B | FlightAware = 浏览器抓取；FlightRadar24 = HTTP 接口；ADS-B = 开放 HTTP 接口 | 非官方 / 开放数据，仅供试用 |
 | 机场 / 跑道 / 导航台 | [OurAirports](https://ourairports.com/data/) | 构建时导入静态数据 | 公有领域 |
 | 空域 | [openAIP](https://www.openaip.net) | 构建时导入静态数据 | CC BY-NC 4.0 |
 | VFR 报告点（VRP） | [openAIP](https://www.openaip.net) | 构建时导入静态数据 | CC BY-NC 4.0 |
@@ -25,6 +25,12 @@
 - 这是服务端 `fetch`，不是浏览器抓取。该免费接口的 CORS 只允许 `flightradar24.com`，所以浏览器页面不能直接请求，必须经由服务端/代理。
 - 机场航班板与上游航迹暂不可用：机场面板会自动收起航班板区域、仅保留标题栏，航迹回退到服务端累计的位置缓冲。
 - **非官方网页接口，可能受地域限制或随时变更，风险自负，仅供本地试用。**
+
+## ADS-B（adsb.lol，开放数据）
+
+- 服务端请求 `https://api.adsb.lol/v2/lat/{lat}/lon/{lon}/dist/{dist}`，无需 key。
+- 作为第三数据源，也作为 FlightRadar24 / FlightAware 失败或 429 时的自动回退。
+- 覆盖取决于社区接收站；半径查询上限 250 海里。
 
 ## 更多
 

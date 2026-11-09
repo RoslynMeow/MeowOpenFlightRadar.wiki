@@ -31,6 +31,12 @@ Access-Control-Allow-Credentials: true
 
 结论：**纯静态不可能**。
 
+### ADS-B（adsb.lol，开放数据）
+
+- 服务端请求 `https://api.adsb.lol/v2/lat/{lat}/lon/{lon}/dist/{dist}`，无需 key
+- 作为第三数据源，也作为 FlightRadar24 / FlightAware 失败或 429 时的**自动回退**
+- 覆盖取决于社区接收站；半径查询上限 250 海里
+
 ### 前端取数
 
 `packages/web/src/api.ts` 只访问本项目服务端：
@@ -47,6 +53,7 @@ Access-Control-Allow-Credentials: true
 | FIR / UIR | VATSpy 构建时导入 | 静态数据 | ✅ |
 | 实时飞机（FlightRadar24） | 官方 / 免费 HTTP 接口 | 服务端请求 | ❌（CORS / 密钥） |
 | 实时飞机（FlightAware） | Playwright / Electron 抓取 | 浏览器抓取 | ❌ |
+| 实时飞机（ADS-B） | adsb.lol 开放 HTTP 接口 | 服务端请求 | ❌（本项目经服务端） |
 | 天气 METAR / TAF | aviationweather.gov（FA 还会抓机场页） | 服务端请求 | ❌ |
 | NOTAM | SkyLink API（`SKYLINK_API_KEY`） | 服务端请求 | ❌（密钥） |
 | SkyVector 航图 | 服务端瓦片代理 + 动态 session | 服务端代理 | ❌ |
