@@ -34,6 +34,7 @@
 | [功能详解](Features) | 地图、标注、图层、机场面板、天气等 |
 | [数据源与抓取](Data-Sources) | 各数据来源、授权与 FlightAware / FlightRadar24 抓取原理 |
 | [架构与开发](Architecture) | monorepo 结构、技术栈、模块职责 |
+| [实现方式](Implementation) | 各功能是静态 / 接口 / 抓取 / 代理，以及 Pages 可行性 |
 | [路线图](Roadmap) | 已完成与后续计划（GitHub Projects） |
 | [FAQ](FAQ) | 常见问题与排查 |
 
