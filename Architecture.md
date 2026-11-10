@@ -32,6 +32,12 @@ packages/
 - **web**：地图渲染与交互层，各类叠加图层用 Canvas 绘制，SSE 消费实时飞机。
 - **desktop**：Electron 主进程，内置 Chromium 处理抓取，electron-builder 产出便携包。
 
+## 分支策略
+
+- `dev`：唯一开发分支，功能 / 修复 / 文档直接提交到这里。
+- `main`：稳定 / 发布分支，只从 `dev` 合并。
+- 不再创建长期 feature / release 分支；临时分支用完即删。
+
 ## 开发命令
 
 ```bash
