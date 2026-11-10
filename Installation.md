@@ -37,7 +37,7 @@ npm run dist:dir     # 免打包，仅生成解包目录
 
 `dev` / `build` / `start` 前会自动运行 `setup:data`，**只导入缺失的数据**（机场/导航台、空域、报告点、情报区），已存在则跳过。
 
-强制刷新：删掉 `packages/server/data/` 下对应文件，或用单独的导入脚本：
+强制刷新：删掉对应数据文件，或用单独的导入脚本：
 
 ```bash
 npm run import:airports
@@ -46,7 +46,25 @@ npm run import:rpp
 npm run import:fir
 ```
 
-生成的静态数据位于 `packages/server/data/`（已 gitignore）。
+生成目录：
+
+```text
+packages/core/data/            机场 / 导航台 / VRP / FIR
+packages/airspace/data/airspace/   openAIP 空域
+```
+
+两者都已 gitignore；npm 包发布时通过 `files` 白名单包含。
+
+## 作为 npm 包使用
+
+核心逻辑也可以单独安装使用：
+
+```bash
+npm i meow-open-flight-core
+npm i meow-open-flight-airspace
+```
+
+详见 [npm 包](Packages)。
 
 ## 代理
 

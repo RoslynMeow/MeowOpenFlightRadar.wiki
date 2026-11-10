@@ -36,6 +36,15 @@
 
 各功能属于「静态数据 / HTTP 接口 / 浏览器抓取 / 服务端代理」的完整清单，以及纯静态页面能否使用，见 [实现方式](Implementation)。
 
+## npm 包分发
+
+静态数据也会随 npm 包分发：
+
+- `meow-open-flight-core`：机场 / 跑道、导航台、VRP、FIR
+- `meow-open-flight-airspace`：openAIP 空域
+
+实时飞机、天气和 NOTAM 不进入 npm 包，仍由 Core 在运行时请求。详见 [npm 包](Packages)。
+
 ## 声明
 
 本项目**仅供个人学习、研究与技术交流使用**，禁止任何商业用途，且不提供任何担保。

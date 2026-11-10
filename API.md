@@ -1,5 +1,7 @@
 # API 参考
 
+> HTTP 路由由 [`meow-open-flight-core`](Packages) 提供。包级 API（静态数据查询、数据源、坐标解析、格式化、半径 bbox）见 [npm 包](Packages)。
+
 | 方法 | 路径 | 说明 |
 | --- | --- | --- |
 | GET | `/health` | 健康检查（含各数据集是否就绪） |

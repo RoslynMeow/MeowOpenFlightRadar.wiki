@@ -2,15 +2,23 @@
 
 ## 目录结构
 
-```
+```text
 packages/
-  shared/    共享类型与工具（Aircraft / Airport / Runway / Navaid / TrackPoint / BBox）
-  server/    Hono API：数据源适配器 + 后台轮询缓存 + 静态航空数据 + SSE
-             data/      生成的静态数据（setup:data 生成，已 gitignore）
-             scripts/   导入脚本 import-*.mjs + setup-data.mjs
+  core/      npm: meow-open-flight-core
+             静态数据、实时数据源、轮询/SSE、天气/NOTAM/SkyVector、坐标解析、Hono API
+             data/      机场 / 导航台 / VRP / FIR（setup:data 生成，已 gitignore）
+             scripts/   import-*.mjs + setup-data.mjs + verify-data.mjs
+
+  airspace/  npm: meow-open-flight-airspace
+             openAIP 全球空域数据与 bbox 查询
+             data/airspace/  index.json + 各国 .geojson（已 gitignore）
+
+  server/    私有薄壳：createCore() + 注入 airspace + 启动 API
   web/       Vite + meow-tile-kit + Leaflet：地图与各叠加图层
   desktop/   Electron 主进程（内置 Chromium 抓取）+ electron-builder 打包
 ```
+
+`packages/shared` 已移除；共享类型和 BBox 工具在 `meow-open-flight-core/shared`。
 
 ## 技术栈
 
@@ -18,8 +26,9 @@ packages/
 
 ## 模块职责
 
-- **shared**：跨端共享的类型与纯工具函数，无运行时依赖。
-- **server**：对外提供 REST + SSE；把上游实时数据适配成统一格式，后台按订阅视野轮询并缓存；加载并查询本地静态航空数据（机场/跑道/导航台/空域/情报区/程序）。
+- **core**：静态数据查询、数据源适配器、后台轮询 + SSE、天气 / NOTAM / SkyVector、16 种坐标格式解析与格式化、Hono 路由。
+- **airspace**：openAIP 空域数据，按国家懒加载，按 bbox 查询。
+- **server**：创建 Core，注入空域数据，启动 API；不再包含数据源和业务实现。
 - **web**：地图渲染与交互层，各类叠加图层用 Canvas 绘制，SSE 消费实时飞机。
 - **desktop**：Electron 主进程，内置 Chromium 处理抓取，electron-builder 产出便携包。
 
@@ -29,7 +38,9 @@ packages/
 npm run dev          # API + 前端
 npm run build        # 构建 web
 npm run typecheck    # 全 workspace 类型检查
+npm run test         # Vitest
+npm run verify:data  # 校验静态数据与 manifest
 npm run dist:win     # Windows 便携版
 ```
 
-详见 [安装与运行](Installation)。
+npm 包的安装、API 与发布流程见 [npm 包](Packages)。

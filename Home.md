@@ -5,6 +5,8 @@
 ## 最近更新
 
 ### 未发布
+- 抽出 npm 包 `meow-open-flight-core` / `meow-open-flight-airspace`，应用改为依赖这两个包
+- 新增坐标解析：16 种格式、格子 bbox、点 + 半径 bbox
 - 移除 FAA CIFP 航路点 / SID-STAR 代码（SkyVector World 航图保留）
 
 ### v1.2.0 · 2026-11-02
@@ -34,6 +36,7 @@
 | [功能详解](Features) | 地图、标注、图层、机场面板、天气等 |
 | [数据源与获取方式](Data-Sources) | 各数据来源、授权，以及 FlightAware 抓取 / FlightRadar24 接口 |
 | [架构与开发](Architecture) | monorepo 结构、技术栈、模块职责 |
+| [npm 包](Packages) | `meow-open-flight-core` / `meow-open-flight-airspace` 的安装、API、许可与发布 |
 | [实现方式](Implementation) | 各功能是静态 / 接口 / 抓取 / 代理，以及 Pages 可行性 |
 | [分发与部署](Deployment) | 桌面版 / 浏览器版，以及 Docker、Serverless 暂不做的原因 |
 | [路线图](Roadmap) | 已完成与后续计划（GitHub Projects） |
