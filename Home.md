@@ -39,12 +39,11 @@
 | [npm 包](Packages) | `meow-open-flight-core` / `meow-open-flight-airspace` 的安装、API、许可与发布 |
 | [实现方式](Implementation) | 各功能是静态 / 接口 / 抓取 / 代理，以及 Pages 可行性 |
 | [分发与部署](Deployment) | 桌面版 / 浏览器版，以及 Docker、Serverless 暂不做的原因 |
-| [路线图](Roadmap) | 已完成与后续计划（GitHub Projects） |
+| [进度与记录](Roadmap) | 通过 GitHub Issues 跟踪，开始/完成时间以 Issue 为准 |
 | [FAQ](FAQ) | 常见问题与排查 |
 
 ## 常用链接
 
 - [源码仓库](https://github.com/RoslynMeow/MeowOpenFlightRadar)
 - [Releases](https://github.com/RoslynMeow/MeowOpenFlightRadar/releases/latest)
-- [Roadmap 看板](https://github.com/users/RoslynMeow/projects/3)
 - [Issues](https://github.com/RoslynMeow/MeowOpenFlightRadar/issues)

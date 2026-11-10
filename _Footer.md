@@ -1,1 +1,1 @@
-[源码](https://github.com/RoslynMeow/MeowOpenFlightRadar) · [Releases](https://github.com/RoslynMeow/MeowOpenFlightRadar/releases/latest) · [路线图](https://github.com/users/RoslynMeow/projects/3) · 仅供个人学习与技术交流，禁止商业用途
+[源码](https://github.com/RoslynMeow/MeowOpenFlightRadar) · [Releases](https://github.com/RoslynMeow/MeowOpenFlightRadar/releases/latest) · [Issues](https://github.com/RoslynMeow/MeowOpenFlightRadar/issues) · 仅供个人学习与技术交流，禁止商业用途
