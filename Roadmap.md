@@ -1,11 +1,26 @@
-# 进度与记录
+# 路线图
 
-开发进度通过 **GitHub Issues** 跟踪，不再使用 GitHub Projects。
+开发进度通过 **GitHub Issues** 记录，Project 只是视图：
 
-- 新功能 / 修复 / 文档任务先开一条 Issue。
-- 完成时关闭 Issue，并在关闭评论或提交信息里引用对应的 PR / commit。
-- **开始时间 = Issue 创建时间；完成时间 = Issue 关闭时间。**
-- 不再维护 Project 的 Date / Start date 字段，也不使用 PR 工作流写 Project。
+[**MeowOpenFlightRadar Roadmap ✈️**](https://github.com/users/RoslynMeow/projects/5)
+
+## 视图
+
+| 视图 | 用途 |
+| --- | --- |
+| **Roadmap** | 按 Start / End 日期查看时间线 |
+| **Board** | 按 Status 分组（Todo / In Progress / Done / Deferred / Canceled） |
+| **All Issues** | 全部 Issue 表格 |
+| **Canceled** | 已取消 |
+| **Deferred** | 暂缓 |
+
+## 规则
+
+- 开始时间 = Issue 创建时间
+- 完成时间 = Issue 关闭时间
+- 取消 / 暂缓会在 Issue 上加 `canceled` / `deferred` 标签
+- Project 的 Start / End 字段从 Issue 日期填写
+- Issue 是记录源，Project 只负责展示
 
 ## 已完成
 
@@ -26,6 +41,6 @@
 
 ## 进行中 / 计划
 
-- 暂无；新计划请直接开 Issue。
+- 暂无；新计划请开 Issue，并加入 Project。
 
-> 历史 Issue 与完成记录：[Issues](https://github.com/RoslynMeow/MeowOpenFlightRadar/issues?q=is%3Aissue)
+> [打开路线图](https://github.com/users/RoslynMeow/projects/5) · [全部 Issues](https://github.com/RoslynMeow/MeowOpenFlightRadar/issues)
