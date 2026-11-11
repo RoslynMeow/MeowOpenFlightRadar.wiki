@@ -8,8 +8,8 @@
 
 | 视图 | 用途 |
 | --- | --- |
-| **Roadmap** | 按 Start / End 日期查看时间线 |
-| **Board** | 按 Status 分组（Todo / In Progress / Done / Deferred / Canceled） |
+| **Roadmap** | 时间线视图（在视图设置中选择 Start / End 日期） |
+| **Board** | 看板视图（在视图设置中按 Status 分组） |
 | **All Issues** | 全部 Issue 表格 |
 | **Canceled** | 已取消 |
 | **Deferred** | 暂缓 |
